@@ -9,3 +9,9 @@ Measured April–September PV output in nine remote Alaskan diesel communities (
 Contents: scripts/ (analysis code), tables/ (monthly measured-to-expected ratios for 210 community-months, village and community-year results), data/ (community-year gate table). Raw PCE reports are not redistributed.
 
 Licence: derived tables CC BY 4.0; scripts MIT (see LICENSE-scripts.txt).
+
+Run: see `REPRODUCTION.md`. The scripts need Python 3 with numpy and pandas, and a clone of the public PCE repository.
+
+Check (17 December 2026): the four scripts were run on commit d1ab98a of that repository. The seven tables they write are byte-identical to the files in `tables/`.
+
+AI tools, including Claude, helped write the code and this documentation; see `AI_ASSISTANCE.md`.

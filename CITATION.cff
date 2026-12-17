@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these scripts or tables, please cite the Zenodo deposit."
+type: dataset
+title: "Scripts and derived tables for \"Measured multi-community yield and monthly availability of photovoltaics in Alaska's diesel microgrids\""
+doi: 10.5281/zenodo.25321112
+date-released: 2026-12-17
+authors:
+  - family-names: Wang
+    given-names: Gang
+    affiliation: WG Solar Pte Ltd
+    orcid: "https://orcid.org/0009-0005-6614-9558"

@@ -1,0 +1,7 @@
+case,community_years,mean_pct,shut_pct,low_pct
+main,35,75.35,6.35,18.3
+PVGIS-ERA5 reference,35,72.35,6.63,21.02
+Noorvik as a semicircular array,35,76.98,6.35,16.67
+Noorvik as a full circle,35,79.09,6.35,14.56
+Noorvik 23 kW and Shungnak-Kobuk 233 kW,35,76.89,6.35,16.76
+Without the nine seasons with PV filed as wind,26,80.67,8.55,10.78

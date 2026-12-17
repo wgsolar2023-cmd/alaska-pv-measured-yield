@@ -1,0 +1,46 @@
+﻿village,year,apr_sep_kwh,kwdc,capacity_status,kwh_per_kw,flag,tier
+Akiachak,2025,118501,200.0,nominal,593.0,,B
+Akiachak,2026,119270,200.0,nominal,596.0,,B
+Buckland,2026,29152,45.4,confirmed,642.0,,A
+Deering,2021,35552,48.5,confirmed,733.0,implausibly high month 5 (229 kWh/kW),B
+Deering,2024,35242,48.5,confirmed,727.0,,A
+Deering,2025,25852,48.5,confirmed,533.0,,A
+Deering,2026,24108,48.5,confirmed,497.0,reported zero in month 9,B
+Eagle,2016,17317,24.0,confirmed,722.0,,A
+Eagle,2017,19608,24.0,confirmed,817.0,,A
+Eagle,2018,18111,24.0,confirmed,755.0,,A
+Eagle,2019,18433,24.0,confirmed,768.0,,A
+Eagle,2020,21939,24.0,confirmed,914.0,implausibly high month 8 (244 kWh/kW),B
+Eagle,2022,15259,24.0,confirmed,636.0,April filled from raw PCE type 'Other',A
+Eagle,2023,15177,24.0,confirmed,632.0,,A
+Eagle,2024,16359,24.0,confirmed,682.0,,A
+Eagle,2025,15760,24.0,confirmed,657.0,,A
+Kaltag,2013,7203,9.6,confirmed,750.0,,A
+Kaltag,2014,6608,9.6,confirmed,688.0,,A
+Kaltag,2015,6570,9.6,confirmed,684.0,,A
+Kaltag,2016,5270,9.6,confirmed,549.0,reported zero in month 6,B
+Kaltag,2017,5621,9.6,confirmed,586.0,,A
+Kaltag,2018,13,9.6,confirmed,1.0,near-zero whole season,A
+Kaltag,2019,14,9.6,confirmed,1.0,near-zero whole season,A
+Kaltag,2020,6321,9.6,confirmed,658.0,,A
+Kaltag,2021,5033,9.6,confirmed,524.0,,A
+Kaltag,2022,3755,9.6,confirmed,391.0,,A
+Kaltag,2023,4547,9.6,confirmed,474.0,,A
+Kotzebue,2021,477094,576.0,confirmed,828.0,June 204 kWh/kW over screening line,B
+Kotzebue,2024,1119123,1206.0,confirmed,928.0,May 322 kWh/kW not credible,B
+Kotzebue,2025,900859,1206.0,confirmed,747.0,July filled from raw PCE type 'Other'; all months within 5 % of EIA-923,A
+Kotzebue,2026,1093705,1206.0,confirmed,907.0,"some months rounded to 500 or 1,000 kWh",A
+Manley Hot Springs,2025,116400,207.9,confirmed,560.0,,A
+Noatak,2024,181618,280.6,confirmed,647.0,Jul-Sep from Northwest Arctic Borough IPP reports; Aug printed on chart in 28 Oct 2024 packet,A
+Noatak,2025,77497,280.6,confirmed,276.0,"May, Sep from PCE; Apr, Jun-Aug read off Figure 8 of DOE report DE-IE0000146 (about +/-100 kWh)",A
+Noorvik,2018,9670,28.8,confirmed,336.0,,A
+Noorvik,2019,7373,28.8,confirmed,256.0,,A
+Noorvik,2020,9829,28.8,confirmed,341.0,,A
+Noorvik,2021,9345,28.8,confirmed,324.0,,A
+Noorvik,2022,10554,28.8,confirmed,366.0,,A
+Noorvik,2023,9354,28.8,confirmed,325.0,,A
+Nunam Iqua,2025,11613,,none,,,no capacity
+Perryville,2020,756,,none,,,no capacity
+Shungnak-Kobuk,2022,161158,223.5,confirmed,721.0,,A
+Shungnak-Kobuk,2023,141044,223.5,confirmed,631.0,,A
+Shungnak-Kobuk,2024,148991,223.5,confirmed,667.0,Jul-Sep from Northwest Arctic Borough IPP reports; Aug printed on chart in 28 Oct 2024 packet,A
